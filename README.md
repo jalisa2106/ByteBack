@@ -48,3 +48,6 @@ This application serves as a technical demonstration of modern full-stack patter
 
 Developed by Jalisabanu Malik
 Computer Science Student at Charusat University
+
+<!--TRACKER_START-->
+<!--TRACKER_END-->
